@@ -1,0 +1,16 @@
+# ClearQuote NL-SQL System Dependencies
+
+# LLM
+groq>=0.4.0
+
+# Database
+psycopg2-binary>=2.9.0
+
+# Web UI
+streamlit>=1.30.0
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# Data Processing (use pre-built wheel)
+pandas
